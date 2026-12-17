@@ -1,4 +1,5 @@
 const newsletterUrl = "https://brdsa.solidarity.tech/join";
+const joinUrl = "https://go.dsausa.org/batonrouge";
 
 export const config  = {
 	title: 'Baton Rouge DSA',
@@ -8,7 +9,7 @@ export const config  = {
 	author: "BRDSA",
 	email: "contact@brdsa.org",
 	// national DSA membership, via the chapter's landing page
-	joinUrl: "https://go.dsausa.org/batonrouge",
+	joinUrl,
 	// chapter email list
 	newsletterUrl,
 	// title is visible, link is link, caption is put in tooltip <a href={link} title={caption}>{title}</a>
@@ -32,7 +33,7 @@ export const config  = {
 
 export const defaultQrUrls = [
 	'https://program.dsausa.org/#what-we-fight-for-heading',
-	'https://go.dsausa.org/batonrouge/',
+	joinUrl,
 	'https://www.brdsa.org/',
 	'https://www.brdsa.org/donate/',
 	'https://www.venmo.com/u/BRDSA/'
