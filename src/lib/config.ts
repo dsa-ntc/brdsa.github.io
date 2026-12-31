@@ -22,8 +22,10 @@ export const config  = {
 	{
 		Instagram: 'https://www.instagram.com/batonrougedsa',
 		Bluesky: 'https://bsky.app/profile/batonrougedsa.bsky.social',
-		Facebook: 'https://www.facebook.com/batonrougedsa',
+		Facebook: 'https://www.facebook.com/batonrougeDSA',
 		Twitter: 'https://twitter.com/BatonRougeDSA',
+		Threads: 'https://threads.com/BatonRougeDSA',
+		TikTok: 'https://tiktok.com/@DSABatonRouge',
 		GitHub: 'https://github.com/dsa-ntc/brdsa.github.io',
 		EmailUs: 'mailto:contact@brdsa.org',
 		Newsletter: newsletterUrl,
